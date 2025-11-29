@@ -1,0 +1,41 @@
+html {
+  font-size: 16px; /* basiswaarde */
+}
+body {
+  background-color: black;
+  color: white;
+  font-family: "Liberation Sans", Helvetica, sans-serif;
+  font-style: bold;
+  padding-top: 9rem;
+}
+h1 {
+    font-size: 3rem;
+}
+p {
+    font-size: 1rem;
+}
+.center-text {text-align: center;}
+footer {
+    margin-top: 3rem;
+    border-top: 2px  solid white;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+}
+a{
+    color: red;
+}
+.vlees {
+    margin-top: 6rem;
+    text-align: justify;
+}
+@media (min-width: 1024px) {
+    body {
+        font-size: 20px;
+        margin-left: 25%;
+        margin-right: 25%;
+    }
